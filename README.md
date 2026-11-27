@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-I'm a Senor Data Engineer and Educator.
+I'm an Engineer and Educator.
